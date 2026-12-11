@@ -1,5 +1,7 @@
 # ELUME
 
+**[Live demo](https://elume-nine.vercel.app/)** &nbsp;·&nbsp; **[Portfolio](https://portfolio-nishant-sahu1.vercel.app)**
+
 A full-stack e-commerce web application featuring a React frontend and an Express/MongoDB backend dedicated to user authentication and session management.
 
 ---
